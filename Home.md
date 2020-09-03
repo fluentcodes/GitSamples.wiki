@@ -23,15 +23,15 @@
 ## css
 [CSS](https://github.com/fluentcodes/sandbox/tree/css) has actually no topic branch. It's just one html page, where I try to define a nowrap in textarea with CSS.
 
-## Topic Branches Concept
-The sandbox repository should show how you can use git to
+## Topic Branch Concept
+The sandbox repository should show how one can use git to
+* remove code from (wiki) documentation
 * gather codes from experiment
-* divide it in topic branches
+* divide in topic branches
 * share it with others
-* documentation in an external wiki
 
 So you will find only this README on master. **The branches contains the code**.
-Information about the code content is in the [github wiki](https://github.com/fluentcodes/sandbox/wiki).
+Information about the code content is in the github wiki.
 
 It's intention is to be a kind of memory for experiments, when one need to get into a special topic. Sometimes
 frameworks or languages don't work as one expect or a non working solution is published.
