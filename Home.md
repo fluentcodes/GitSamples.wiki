@@ -30,8 +30,10 @@ The sandbox repository should show how one can use git to
 * divide in topic branches
 * share it with others
 
-So you will find only this README on master. **The branches contains the code**.
-Information about the code content is in the github wiki.
+In tutorials and documentation the text is spoiled with tons of code snippets which partly are in a broken state.
+With the sandbox I want show how git can help to split code and description to create better documentations.
+* Branches contains the code.
+* Description of the code in a wiki.
 
 It's intention is to be a kind of memory for experiments, when one need to get into a special topic. Sometimes
 frameworks or languages don't work as one expect or a non working solution is published.
