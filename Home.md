@@ -3,13 +3,13 @@
  [Java](https://github.com/fluentcodes/sandbox/tree/java) has some tests for different topics like encryption.
 
 ### java-template
-[Java Template](https://github.com/fluentcodes/sandbox/tree/java7-empty): Just an empty template with a pom as template for new topic branches.
+[Java Template](https://github.com/fluentcodes/sandbox/tree/java7-empty) is an empty template with a pom as template for new topic branches.
 
 ### java8
-[Java8](https://github.com/fluentcodes/sandbox/tree/java8)
+[Java8](https://github.com/fluentcodes/sandbox/tree/java-8) contains some examples for java 8 features like streaming. Examples still in a main style
 
 ## Java Libraries
-[Libraries](https://github.com/fluentcodes/sandbox/tree/java-libs)
+[Libraries](https://github.com/fluentcodes/sandbox/tree/java-libs) is just an empty template with a pom to create new topic branches.
 
 ### java-libs-gson
 [Gson](https://github.com/fluentcodes/sandbox/tree/java-libs-gson) has some performance tests.
