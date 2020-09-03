@@ -1,20 +1,34 @@
 # Topic Branches
-* [Java]((https://github.com/fluentcodes/sandbox/tree/java)
-* * [Java Template]((https://github.com/fluentcodes/sandbox/tree/java7-empty): Just an empty template with a pom as template for new topic branches.
-* * [Java8]((https://github.com/fluentcodes/sandbox/tree/java8)
-* * [Libraries]((https://github.com/fluentcodes/sandbox/tree/java-libs)
-* * * [Gson]((https://github.com/fluentcodes/sandbox/tree/java-libs-gson): With some performance tests.
-* [JavaScript](https://github.com/fluentcodes/sandbox/tree/js)
-* * [NodeJS](https://github.com/fluentcodes/sandbox/tree/js-node)
-* * [TypeScript](https://github.com/fluentcodes/sandbox/tree/ts)
-* [CSS](https://github.com/fluentcodes/sandbox/tree/css)
+## java
+ [Java](https://github.com/fluentcodes/sandbox/tree/java) has some tests for different topics like encryption.
+
+### java-template
+[Java Template](https://github.com/fluentcodes/sandbox/tree/java7-empty): Just an empty template with a pom as template for new topic branches.
+
+### java8
+[Java8](https://github.com/fluentcodes/sandbox/tree/java8)
+
+## Java Libraries
+[Libraries](https://github.com/fluentcodes/sandbox/tree/java-libs)
+
+### java-libs-gson
+[Gson](https://github.com/fluentcodes/sandbox/tree/java-libs-gson) has some performance tests.
+
+## js
+[JavaScript](https://github.com/fluentcodes/sandbox/tree/js) is very initial
+
+### js-node
+ [NodeJS](https://github.com/fluentcodes/sandbox/tree/js-node) is very initial
+
+## css
+[CSS](https://github.com/fluentcodes/sandbox/tree/css) has actually no topic branch. It's just one html page, where I try to define a nowrap in textarea with CSS.
 
 ## Topic Branches Concept
 The sandbox repository should show how you can use git to
 * gather codes from experiment
 * divide it in topic branches
 * share it with others
-* document it with an external wiki
+* documentation in an external wiki
 
 So you will find only this README on master. **The branches contains the code**.
 Information about the code content is in the [github wiki](https://github.com/fluentcodes/sandbox/wiki).
