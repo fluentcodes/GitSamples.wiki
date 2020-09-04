@@ -20,8 +20,8 @@ some experiments on a java command line interface I like with an object
 approach.
 
 ### java-springboot
-[spring boot](https://github.com/fluentcodes/sandbox/tree/java-springboot)
-example for further experiments.
+[spring boot](https://github.com/fluentcodes/sandbox/tree/java-spring-boot)
+contains an example for further experiments.
 
 ## js
 [JavaScript](https://github.com/fluentcodes/sandbox/tree/js) is very initial
