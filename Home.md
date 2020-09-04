@@ -14,6 +14,15 @@
 ### java-libs-gson
 [Gson](https://github.com/fluentcodes/sandbox/tree/java-libs-gson) has some performance tests.
 
+### java-libs-cli-jewelcli
+[jewelcli](https://github.com/fluentcodes/sandbox/tree/java-libs-cli-jewelcli)
+some experiments on a java command line interface I like with an object
+approach.
+
+### java-springboot
+[spring boot](https://github.com/fluentcodes/sandbox/tree/java-springboot)
+example for further experiments.
+
 ## js
 [JavaScript](https://github.com/fluentcodes/sandbox/tree/js) is very initial
 
@@ -21,7 +30,14 @@
  [NodeJS](https://github.com/fluentcodes/sandbox/tree/js-node) is very initial
 
 ## css
-[CSS](https://github.com/fluentcodes/sandbox/tree/css) has actually no topic branch. It's just one html page, where I try to define a nowrap in textarea with CSS.
+<p>[CSS](https://github.com/fluentcodes/sandbox/tree/css) has actually
+only one page.
+</p>
+
+<p>The problem I worked on for <a href="elasticobject.org">elastic objects</a>: try to define a
+<a
+href="https://github.com/fluentcodes/sandbox/blob/css/TextAreaWrapOffInCss.html">nowrap
+in textarea" with CSS</a>.</p>
 
 ## Topic Branch Concept
 The sandbox repository should show how one can use git to
