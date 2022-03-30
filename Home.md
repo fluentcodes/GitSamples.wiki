@@ -30,9 +30,8 @@ contains an example for further experiments.
  [NodeJS](https://github.com/fluentcodes/sandbox/tree/js-node) is very initial
 
 ## css
-<p>[CSS](https://github.com/fluentcodes/sandbox/tree/css) has actually
+[CSS](https://github.com/fluentcodes/sandbox/tree/css) has actually
 only one page.
-</p>
 
 <p>The problem I worked on for <a href="elasticobject.org">elastic objects</a>: try to define a
 <a
